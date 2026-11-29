@@ -1,4 +1,4 @@
 # FLUID POWER FORMULAS
 
-- More math will be added.
-- Stay tuned!
+- Math will be based on my Fluid Power Primer
+- Study it closely!
