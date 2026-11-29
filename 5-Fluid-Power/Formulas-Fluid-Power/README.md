@@ -1,4 +1,4 @@
 # FLUID POWER FORMULAS
 
-- More will be added.
+- More math will be added.
 - Stay tuned!
