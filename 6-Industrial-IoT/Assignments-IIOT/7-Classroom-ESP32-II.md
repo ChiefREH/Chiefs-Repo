@@ -3,6 +3,7 @@
 
 ## Test the following communication protocols:
 - WiFi
+- ESP-NOW
 
 ## Write Arduino Sketch code to perform the following:
 - Scan for WiFi networks
