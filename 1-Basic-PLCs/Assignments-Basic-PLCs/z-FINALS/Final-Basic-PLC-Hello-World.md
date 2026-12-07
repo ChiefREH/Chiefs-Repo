@@ -40,7 +40,7 @@ There will be no whole words on the I/O, only single letters that stream
 
 ## VIDEO DEMONSTRATIONS:
 
-- In Lab
+- In Lab with Studio 5000 and CompactLogix 5380
 
 [![Watch YouTube Video](https://img.youtube.com/vi/gNxWlzu8lcw/hqdefault.jpg)](https://youtu.be/gNxWlzu8lcw)
 
