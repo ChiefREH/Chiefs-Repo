@@ -9,4 +9,6 @@ Complete the following tasks:
 Note:
 - See Sketch #8 for details.
 
+## EXAMPLE WIRING
+
 ![AC Motor Wiring](Assignment-Motor-Wiring-Images/Motor-Wiring.jpg)
