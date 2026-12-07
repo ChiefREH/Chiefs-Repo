@@ -38,8 +38,13 @@ There will be no whole words on the I/O, only single letters that stream
 
 *Proper rung documentation is mandatory.
 
-## VIDEO DEMONSTRATION:
+## VIDEO DEMONSTRATIONS:
 
-- Created in [Studio.Rungs.Dev](https://studio.rungs.dev/)
+- In Lab
+
+[![Watch YouTube Video](https://img.youtube.com/vi/gNxWlzu8lcw/hqdefault.jpg)](https://youtu.be/gNxWlzu8lcw)
+
+
+- Created in [Studio.Rungs.Dev](https://studio.rungs.dev/) PLC simulator
 
 [![Watch the video](https://img.youtube.com/vi/1TJOZQSdhzs/maxresdefault.jpg)](https://youtu.be/1TJOZQSdhzs)
