@@ -20,4 +20,3 @@
 - Arduino OPTA PLC
 - Espressif ESP32
 - Raspberry Pi
-- Random conveyors
