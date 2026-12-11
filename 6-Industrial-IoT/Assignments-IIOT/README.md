@@ -2,7 +2,6 @@
 
 ### KITBASHING 101
 
-- Gather together different brands
 - Wire together different brands
 - Give them WiFi capability
 - Give them a communication protocol
