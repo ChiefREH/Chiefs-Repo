@@ -6,8 +6,9 @@
 - Wire together different brands
 - Give them WiFi capability
 - Give them a communication protocol
-- Make them talk to each other!
-- Profit $$$
+- Make them talk to each other
+- ???
+- Profit
 
 ![Conveyors](Assignments-IIOT-Images/IIOT-Conveyors.jpg)
 
