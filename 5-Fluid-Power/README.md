@@ -19,4 +19,4 @@
 
 
 5. Design a Fluid Power Control System.
-    - _Performed in lab: hands on/lab_
+    - _Performed in lab: Deploy a PLC Control System_
