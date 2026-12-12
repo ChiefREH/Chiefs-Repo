@@ -3,7 +3,7 @@
 ## COURSE LEARNING OUTCOMES
 
 1. Read fluid power schematic diagrams.
-    - _Performed in class: written exam_
+    - _Performed in class: Final Symbols exam_
 
 
 2. Explain the operation of actuators.
