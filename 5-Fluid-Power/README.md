@@ -7,7 +7,7 @@
 
 
 2. Explain the operation of actuators.
-    - _Performed in lab: hands on/lab_
+    - _Performed in lab: Manual Cylinder Control_
 
 
 3. Explain the operation of solenoid and control valves.
