@@ -7,15 +7,15 @@
 
 
 2. Explain the operation of actuators.
-    - _Performed in lab: Manual Cylinder Control_
+    - _Performed in class: Simulation 1-Cylinder + Lights_
 
 
 3. Explain the operation of solenoid and control valves.
-    - _Performed in lab: hands on/lab_
+    - _Performed in class: Simulation 1-Cylinder Pilot Sequence_
 
 
 4. Explain the operation of hydraulic and pneumatic power sources
-    - _Performed in lab: hands on/lab_
+    - _Performed in class: Simulation 2-Cylinder Pilot Sequence_
 
 
 5. Design a Fluid Power Control System.
