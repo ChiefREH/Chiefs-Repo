@@ -11,4 +11,4 @@
 
 
 - SUMMARIZE A CURRENT TOPIC
-    - _Performed in class: Written Exam_
+    - _Performed in class: Oral Exam_
