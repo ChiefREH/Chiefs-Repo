@@ -1,4 +1,4 @@
-# BASIC BITS
+# BASICS
 
 ## TAGS
 
