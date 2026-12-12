@@ -9,6 +9,15 @@
     - Based on what is stored at the location, the instruction generates a true/false signal for the output instruction (OTE)
 
 
+## BITS
+
+- XIC: Examine If Closed
+- XIO: Examine If Open
+- OTE: Output Energized
+- OTL: Output Latch
+- OTU: Output Unlatch
+
+
 ## TRUTH TABLE
 
 | Instruction | Bit = 0  | Bit = 1  |
