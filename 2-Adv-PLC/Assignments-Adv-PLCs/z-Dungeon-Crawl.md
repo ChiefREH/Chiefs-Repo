@@ -149,9 +149,11 @@ Randomly Generated Creature (1-6) for Combat:
 When you **land on a tile** with an ENEMY creature...
  
 ### Roll for Initiative (DC 12):
-- Roll 1d20 vs DC 12 (no stats, mods or bonuses)
+- Roll 1d20 vs DC 12:
     - **Equal to or greater** than the DC, the Character goes first. 
-    - **Less than** the DC, the Enemy goes first! 
+    - **Less than** the DC, the Enemy goes first!
+
+>The Rogue has Advantage on Initiative
  
 ### Everyone gets **ONE Action** on their Turn:
 - Roll 1d20 + relevant Stat + **Bonus** (if any) vs DC 
