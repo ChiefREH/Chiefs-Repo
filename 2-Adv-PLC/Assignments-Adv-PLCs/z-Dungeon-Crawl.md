@@ -53,7 +53,7 @@ Create an interface for Player Class selection based on the following three choi
 - :crossed_swords: Sword stat (+2 bonus to attack, 1d6 dmg)
 
 **THE ROGUE**
-- :dagger: Dagger stat (no attack bonus, 1d6 dmg) 
+- :dagger: Dagger stat (Advantage to attack, 1d6 dmg) 
 
 **THE WIZARD**
 - :fire: Fireball spell (no bonus to attack, 2d6 dmg) 
