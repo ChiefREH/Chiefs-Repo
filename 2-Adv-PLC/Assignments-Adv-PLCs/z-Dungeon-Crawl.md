@@ -43,6 +43,14 @@ Use logic to create **Random Number Generators** for the following dice rolls:
     - Enemies have a fixed damage value. No RNG needed. 
     - See the **Combat** section for Enemy stat blocks
 
+## Critical Hits/Fails
+- A "Natural 20" or "Crit 20" means the dice roll was a 20.
+    - This is the best possible roll!
+- A "Natural 1" or " Crit Fail" means the dice roll was a 1.
+    - This is the worst possible roll!
+
+>See **Combat Outcomes** below for more details
+
 
 ## CHARACTER CREATION & INVENTORY
 
