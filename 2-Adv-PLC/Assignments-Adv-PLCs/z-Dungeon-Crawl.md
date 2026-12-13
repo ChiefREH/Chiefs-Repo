@@ -85,8 +85,9 @@ Based on Player input, allocate the following data to each Class:
 2. Class type selected
 3. Physical stat (for melee attacks) 
 4. Mental stat (for lock-picking/trap disarming) 
-5. Mystical stat (for Spell casting) 
-6. Hit Points (HP) 
+5. Mystical stat (for Spell casting)
+6. Armor Class (AC)
+7. Hit Points (HP) 
 
 
 
