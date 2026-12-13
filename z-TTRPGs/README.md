@@ -74,6 +74,10 @@ The text of Dungeon World is released under a Creative Commons Attribution licen
 
 ICRPG provides a role-playing framework, a creative mindset, and heaps of LOOT players will need to get the job done, no matter what kind of game you're playing. MASTER EDITION combines all the biggest pieces of the ICRPG puzzle, with revised rules, tighter writing, and art from all over the multiverse. It truly is a system at your command.​
 
+### [Black Flag RPG by Kobold Press](https://koboldpress.com/black-flag-roleplaying/)
+
+Black Flag Roleplaying is a free, open gaming system that enables anyone to play and create fantasy tabletop worlds, adventures, and source-books under the Open Roleplaying Content (ORC) license and the Creative Commons license. Using the rules of 5th Edition SRD as a foundation, it allows for D&D gameplay with a modern update and includes new mechanics such as Luck and Talents.
+
 ### [Dungeons & Dragons SRD](https://www.dndbeyond.com/srd)
 
 The System Reference Document (SRD) contains D&D rules content you can use and reference to publish content under Creative Commons.
