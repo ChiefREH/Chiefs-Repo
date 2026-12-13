@@ -29,7 +29,7 @@ Use logic to create **Random Number Generators** for the following dice rolls:
 - :game_die: 1d20 for your **Initiative** and **Attack** rolls.
     - You may **not** automate the player Attack rolls.
     
->If you did that, then YOU aren't really the game; the PLC is just playing with itself! 
+>If you did that, then YOU aren't really playing the game; the PLC is just playing with itself! 
 
 ## Advantage and Disadvantage
 - :game_die: :game_die: 2d20 take the **highest** result for Advantage. 
