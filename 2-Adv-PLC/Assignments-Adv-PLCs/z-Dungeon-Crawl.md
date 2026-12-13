@@ -44,7 +44,8 @@ Use logic to create **Random Number Generators** for the following dice rolls:
 
 - :game_die: 1d6 for random Enemy combat encounters
     - Enemies have a fixed damage value. No RNG needed. 
-    - See the **Combat** section for Enemy stat blocks
+
+>See the **Combat** section for Enemy stat blocks
 
 ## Critical Hits/Fails
 - :white_check_mark: A "Natural 20" or "Crit 20" means the dice roll was a 20.
