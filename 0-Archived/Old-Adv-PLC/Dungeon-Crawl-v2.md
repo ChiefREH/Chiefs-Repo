@@ -1,9 +1,6 @@
 # DUNGEON CRAWL v2.0 - WIP
 
+Notes:
 
-- :key: Lock-Pick stat (Advantage on traps, locks and doors) 
-
-ENEMIES have a unique DC
-
-PLAYERS have a unique DC
-Does Fighter get a +2 shield?
+- traps locks and doors for the Rogue
+- :key: Lock-Pick stat (+3 on traps, locks and doors) 
