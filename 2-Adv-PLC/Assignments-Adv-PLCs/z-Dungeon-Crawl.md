@@ -148,7 +148,7 @@ Randomly Generated Creature (1-6) for Combat:
 
 When you **land on a tile** with an ENEMY creature...
  
-### Roll for Initiative:
+### Roll for Initiative (DC 12):
 - Roll 1d20 vs DC 12 (no stats, mods or bonuses)
     - **Equal to or greater** than the DC, the Character goes first. 
     - **Less than** the DC, the Enemy goes first! 
@@ -166,9 +166,9 @@ When you **land on a tile** with an ENEMY creature...
 
 ## COMBAT LOGIC
 **How are you going to defeat the enemy?**
-- The :crossed_swords: FIGHTER will attack the enemy: Roll 1d20 + Physical stat + weapon bonus vs DC 
-- The :dagger: ROGUE will attack the enemy: Roll 1d20 with Advantage + Physical stat vs DC 
-- The :fire: WIZARD will attack the enemy: Roll 1d20 + Mystical stat vs DC 
+- The :crossed_swords: FIGHTER will attack the enemy: Roll 1d20 + Physical stat + Weapon bonus vs Enemy DC 
+- The :dagger: ROGUE will attack the enemy: Roll 1d20 with Advantage + Physical stat vs Enemy DC 
+- The :fire: WIZARD will attack the enemy: Roll 1d20 + Mystical stat vs Enemy DC 
 
 ## COMBAT OUTCOMES
 
