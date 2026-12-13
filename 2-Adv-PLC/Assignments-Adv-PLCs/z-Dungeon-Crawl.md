@@ -140,7 +140,7 @@ Randomly Generated Creature (1-6) for Combat:
 
 >AC is the target number **YOU** are trying to meet or beat<br>
 >HP is how long the Enemy can last in combat<br>
->DMG is how much damage the Enemy will cause **you** on their successful attack
+>DMG is how much damage the Enemy will inflict on their successful attack
 
 
 | **ROLL** | **ENEMY TYPE**       | **AC** | **HP** | **DMG** |
