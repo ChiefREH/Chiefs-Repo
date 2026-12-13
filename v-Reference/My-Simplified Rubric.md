@@ -1,6 +1,6 @@
-# General Performance Evaluation Rubric
+# MY SIMPLIFIED RUBRICS
 
-## 1. General Performance Rubric
+## 1. General Performance Evaluation Rubric
 
 Evaluates the student's overall performance in completing assigned tasks, including accuracy, technical understanding, problem-solving, workmanship, and adherence to established requirements.
 
@@ -13,7 +13,7 @@ Evaluates the student's overall performance in completing assigned tasks, includ
 | **20%** | Completed only a limited portion of the required work. | **FAIL** |
 | **0%** | Failed to complete the required task. | **FAIL** |
 
-## 2. Safety Rubric
+## 2. Laboratory Safety Evaluation Rubric
 
 Evaluates the student's ability to perform assigned tasks while following established safety procedures, recognizing potential hazards, and maintaining a safe working environment.
 
