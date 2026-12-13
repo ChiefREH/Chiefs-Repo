@@ -138,6 +138,10 @@ Randomly Generated Creature (1-6) for Combat:
 - Hit Points (HP) 
 - Attack Damage (fixed value, no damage RNG) 
 
+>AC is the target number **YOU** are trying to meet or beat<br>
+>HP is how long the Enemy can last in combat
+
+
 | **ROLL** | **ENEMY TYPE**       | **AC** | **HP** | **DMG** |
 | :------: | :------------------- | :----: | :----: | :-----: |
 | 1 | :dragon: DRAGON!          | 17 | 16 | 6 |
