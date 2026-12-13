@@ -22,12 +22,16 @@ To enter, navigate and exit the dungeon before reaching zero Hit Points.
 The following tasks will be graded on daily basis to ensure you are keeping pace with the projected timeline.
 
 
-# 1. CHARACTER CREATION & RNG
+# 1. CHARACTER ACTION RNG
 
 Use logic to create **Random Number Generators** for the following dice rolls:
 - :game_die: 1d20 for your **Initiative** and **Attack** rolls.
     - You may **not** automate the player Attack rolls.
     - If you did that, then YOU aren't really the game; the PLC is just playing with itself! 
+
+- :game_die: :game_die: 2d20 take the **highest** result for Advantage. 
+- :game_die: :game_die: 2d20 take the **lowest** result for Disadvantage.
+
 - :game_die: 1d6 for your **Melee Attack Damage**.
 - :game_die: :game_die: 2d6 for your **Spell Damage**. 
     - "2d6" means you roll two six-sided dice and add up the value for the total spell damage.
