@@ -85,10 +85,12 @@ Based on Player input, allocate the following data to each Class:
 2. Class type selected
 3. Physical stat (for melee attacks) 
 4. Mental stat (for lock-picking/trap disarming) 
-5. Mystical stat (for Spell casting)
+5. Mystical stat (for spell casting)
 6. Armor Class (AC)
 7. Hit Points (HP) 
 
+>AC is the target number the Enemy is trying to meet or beat<br>
+>HP is how long you will last in combat!
 
 
 ### CHARACTER STAT TABLE
