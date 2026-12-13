@@ -159,8 +159,8 @@ When you **land on a tile** with an ENEMY creature...
 - Roll 1d20 + relevant Stat + **Bonus** (if any) vs DC 
     - If your total is equal to or greater than the DC, you **SUCCEED** with the Action. 
     - If your total is less than the DC, you **FAIL** at the Action. 
+- Characters always have the option to leave on their turn.*
 - Enemies will always ATTACK v. **your DC** (automated)
-- Characters always have the option to leave on their turn.* 
 - A normal Action in combat is 6 seconds in length. 
     - _This is good when automating the Enemy's turn, so the Player has time to see the Actions take place._ 
 
