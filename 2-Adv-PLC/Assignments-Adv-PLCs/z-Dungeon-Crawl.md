@@ -136,16 +136,14 @@ Randomly Generated Creature (1-6) for Combat:
 - Hit Points (HP) 
 - Attack Damage (fixed value, no damage RNG) 
 
-   
-| **ROLL** | **ENEMY TYPE** | **AC** | **HP** | **DMG** |
-| :------: | :-------------------- | :---: | :---: | :-----: |
-| 1 | :dragon: DRAGON! | 18 | 14 | 6 |
-| 2 | :bear: MUTANT BEAR | 12 | 8 | 4 |
-| 3 | :dog: MUTANT DOG | 13 | 4 | 3 |
-| 4 | :robot: AI ROBOT | 14 | 10 | 2 |
-| 5 | :spider: MUTANT SPIDER | 13 | 6 | 2 |
-| 6 | :zombie: MUTANT ZOMBIE | 10 | 3 | 1 |
-
+| **ROLL** | **ENEMY TYPE**       | **AC** | **HP** | **DMG** |
+| :------: | :------------------- | :----: | :----: | :-----: |
+| 1 | :dragon: DRAGON!          | 17 | 16 | 6 |
+| 2 | :bear: MUTANT BEAR        | 13 | 10 | 4 |
+| 3 | :dog: MUTANT DOG          | 12 | 5  | 3 |
+| 4 | :robot: AI ROBOT          | 16 | 9  | 2 |
+| 5 | :spider: MUTANT SPIDER    | 14 | 6  | 2 |
+| 6 | :zombie: MINDLESS ZOMBIE  | 10 | 4  | 1 |   
 
 
 # 4. COMBAT ENCOUNTERS
