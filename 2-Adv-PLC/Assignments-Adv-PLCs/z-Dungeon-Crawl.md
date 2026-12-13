@@ -45,7 +45,7 @@ Use logic to create **Random Number Generators** for the following dice rolls:
 >This results in a number between 2 and 12, **not 1 to 12**.
 
 - :game_die: 1d6 for random Enemy combat encounters
-    - Enemies have a fixed damage value. No RNG needed. 
+    - Enemies have a fixed damage value, no Damage RNG needed. 
 
 >See the **Combat** section for Enemy stat blocks
 
