@@ -70,13 +70,11 @@ Based on Player input, allocate the following data to each Class:
 
 
 ### CHARACTER STAT TABLE
-
-| **CHARACTER'S NAME**  | **CLASS** | **PHYSICAL** | **MENTAL** | **MYSTICAL** | **HP** |
-| --------------------- | --------- | :----------: | :--------: | :----------: | :----: |
-| _Requires user input_ | Fighter   |      3       |     1      |      0       |   6    |
-| _Requires user input_ | Rogue     |      2       |     3      |      2       |   4    |
-| _Requires user input_ | Wizard    |      1       |     2      |      3       |   2    |
-
+| **CHARACTER'S NAME** | **CLASS** | **PHYSICAL** | **MENTAL** | **MYSTICAL** | **AC** | **HP** |
+| -------------------- | --------- | :----------: | :--------: | :----------: | :---: | :---: |
+| *_Requires user input_* | Fighter | 3 | 1 | 0 | 14 | 6 |
+| *_Requires user input_* | Rogue | 2 | 3 | 2 | 13 | 4 |
+| *_Requires user input_* | Wizard | 1 | 2 | 3 | 11 | 2 |
 
 
 ### CHARACTER SELECTION SCREEN EXAMPLE 1
