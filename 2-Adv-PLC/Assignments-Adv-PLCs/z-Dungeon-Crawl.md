@@ -162,7 +162,7 @@ When you **land on a tile** with an ENEMY creature...
 - A normal Action in combat is 6 seconds in length. 
 
 >Enemy attacks are automated, meaning you don't press buttons for the creatures.
->Ensure enough time exists for a player to see what the PLC is doing and how their attack played out.
+>Ensure enough time exists for a player to see what the PLC is doing and how their attack plays out.
 
 ## COMBAT LOGIC
 **How are you going to defeat the enemy?**
