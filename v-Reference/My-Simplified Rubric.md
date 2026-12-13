@@ -1,6 +1,6 @@
 # MY SIMPLIFIED RUBRIC
 
-| Score    | Laboratory Rating                                    | Status   |
+| Score    | Rubric Rating                                    | Status   |
 | -------- | ---------------------------------------------------- | -------- |
 | **100%** | Excellent performance                                | **PASS** |
 | **80%**  | Minor deficiencies                                   | **PASS** |
