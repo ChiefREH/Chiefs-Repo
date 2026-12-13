@@ -116,15 +116,20 @@ Randomly Generated Creature (1-6) for Combat:
 - Attack Damage (fixed value, no attack RNG) 
 
    
-| **ROLL** | **ENEMY TYPE**        | **HP** | **DMG** |
-| :------: | :-------------------- | :----: | :-----: |
-|    1     | :robot: AI ROBOT      |   10   |    2    |
-|    2     | :bear: MUTANT BEAR    |   8    |    2    |
-|    3     | :dog: MUTANT DOG      |   4    |    1    |
-|    4     | :snake: MUTANT SNAKE  |   4    |    1    |
-|    5     | :spider: MUTANT SPIDER|   6    |    2    |
-|    6     | :zombie: MUTANT ZOMBIE|   3    |    1    |
+| **ROLL** | **ENEMY TYPE** | **AC** | **HP** | **DMG** |
+| :------: | :-------------------- | :---: | :---: | :-----: |
+| 1 | :robot: AI ROBOT | 14 | 10 | 2 |
+| 2 | :bear: MUTANT BEAR | 12 | 8 | 2 |
+| 3 | :dog: MUTANT DOG | 13 | 4 | 1 |
+| 4 | :snake: MUTANT SNAKE | 14 | 4 | 1 |
+| 5 | :spider: MUTANT SPIDER | 13 | 6 | 2 |
+| 6 | :zombie: MUTANT ZOMBIE | 10 | 3 | 1 |
 
+AC design rationale:
+- AC 10: Slow, predictable, or easy to hit.
+- AC 12: Large, powerful, but relatively slow.
+- AC 13: Average agility.
+- AC 14: Small, fast, or mechanically precise.
 
 
 
