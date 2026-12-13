@@ -1,4 +1,4 @@
-# MY SIMPLIFIED RUBRIC
+# General Performance Evaluation Rubric
 
 ## 1. General Performance Rubric
 
