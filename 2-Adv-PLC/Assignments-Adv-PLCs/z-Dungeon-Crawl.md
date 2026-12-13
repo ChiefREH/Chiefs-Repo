@@ -125,7 +125,7 @@ Navigate the dungeon terrain using an interactive map:
 
 
 
-# 3. ENEMY LOGIC
+# 3. ENEMY STAT BLOCKS
 
 Randomly Generated Creature (1-6) for Combat:
 - Name/Type 
