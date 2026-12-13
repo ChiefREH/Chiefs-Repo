@@ -142,7 +142,7 @@ Randomly Generated Creature (1-6) for Combat:
 | 1 | :robot: AI ROBOT | 14 | 10 | 2 |
 | 2 | :bear: MUTANT BEAR | 12 | 8 | 4 |
 | 3 | :dog: MUTANT DOG | 13 | 4 | 3 |
-| 4 | :snake: MUTANT SNAKE | 14 | 4 | 1 |
+| 4 | :dragon: MUTANT DRAGON | 18 | 14 | 6 |
 | 5 | :spider: MUTANT SPIDER | 13 | 6 | 2 |
 | 6 | :zombie: MUTANT ZOMBIE | 10 | 3 | 1 |
 
