@@ -50,9 +50,9 @@ Use logic to create **Random Number Generators** for the following dice rolls:
 >See the **Combat** section for Enemy stat blocks
 
 ## Critical Hits/Fails
-- :white_check_mark: A "Natural 20" or "Crit 20" means the dice roll was a 20.
+- :white_check_mark: A "Natural 20" or "Crit 20" means the unmodified dice roll was a 20.
     - This is the best possible roll!
-- :x: A "Natural 1" or " Crit Fail" means the dice roll was a 1.
+- :x: A "Natural 1" or " Crit Fail" means the unmodified dice roll was a 1.
     - This is the worst possible roll!
 
 >See **Combat Outcomes** below for more details
