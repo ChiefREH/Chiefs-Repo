@@ -133,7 +133,7 @@ Navigate the dungeon terrain using an interactive map:
 Randomly Generated Creature (1-6) for Combat:
 - Name/Type 
 - Hit Points (HP) 
-- Attack Damage (fixed value, no attack RNG) 
+- Attack Damage (fixed value, no damage RNG) 
 
    
 | **ROLL** | **ENEMY TYPE** | **AC** | **HP** | **DMG** |
