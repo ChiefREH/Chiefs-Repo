@@ -142,12 +142,6 @@ Randomly Generated Creature (1-6) for Combat:
 | 5 | :spider: MUTANT SPIDER | 13 | 6 | 2 |
 | 6 | :zombie: MUTANT ZOMBIE | 10 | 3 | 1 |
 
-AC design rationale:
-- AC 10: Slow, predictable, or easy to hit.
-- AC 12: Large, powerful, but relatively slow.
-- AC 13: Average agility.
-- AC 14: Small, fast, or mechanically precise.
-
 
 
 # 4. COMBAT ENCOUNTERS
