@@ -32,8 +32,10 @@ Use logic to create **Random Number Generators** for the following dice rolls:
 >If you did that, then YOU aren't really playing the game; the PLC is just playing with itself! 
 
 ## Advantage and Disadvantage
-- :game_die: :game_die: 2d20 take the **highest** result for Advantage. 
-- :game_die: :game_die: 2d20 take the **lowest** result for Disadvantage.
+- :game_die: :game_die: 2d20 take the **highest** single result for Advantage. 
+- :game_die: :game_die: 2d20 take the **lowest** single result for Disadvantage.
+
+>These rolls are not added together.
 
 ## Damage
 - :game_die: 1d6 for your **Melee Attack Damage**.
