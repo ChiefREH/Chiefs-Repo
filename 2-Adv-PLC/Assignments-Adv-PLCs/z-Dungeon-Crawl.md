@@ -160,7 +160,9 @@ When you **land on a tile** with an ENEMY creature...
 - Characters always have the option to leave on their turn.*
 - Enemies will always ATTACK v. **your DC**
 - A normal Action in combat is 6 seconds in length. 
-    - _Enemy attacks are automated, meaning you don't press buttons. Ensure enough time exists for a player to see what the PLC is doing and how their attack played out._ 
+
+>Enemy attacks are automated, meaning you don't press buttons.
+>Ensure enough time exists for a player to see what the PLC is doing and how their attack played out.
 
 ## COMBAT LOGIC
 **How are you going to defeat the enemy?**
