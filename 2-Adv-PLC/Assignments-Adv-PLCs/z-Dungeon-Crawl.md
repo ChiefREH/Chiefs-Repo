@@ -140,7 +140,7 @@ Randomly Generated Creature (1-6) for Combat:
 | **ROLL** | **ENEMY TYPE** | **AC** | **HP** | **DMG** |
 | :------: | :-------------------- | :---: | :---: | :-----: |
 | 1 | :robot: AI ROBOT | 14 | 10 | 2 |
-| 2 | :bear: MUTANT BEAR | 12 | 8 | 2 |
+| 2 | :bear: MUTANT BEAR | 12 | 8 | 3 |
 | 3 | :dog: MUTANT DOG | 13 | 4 | 1 |
 | 4 | :snake: MUTANT SNAKE | 14 | 4 | 1 |
 | 5 | :spider: MUTANT SPIDER | 13 | 6 | 2 |
