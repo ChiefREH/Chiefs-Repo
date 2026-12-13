@@ -158,9 +158,9 @@ When you **land on a tile** with an ENEMY creature...
     - If your total is equal to or greater than the DC, you **SUCCEED** with the Action. 
     - If your total is less than the DC, you **FAIL** at the Action. 
 - Characters always have the option to leave on their turn.*
-- Enemies will always ATTACK v. **your DC** (automated)
+- Enemies will always ATTACK v. **your DC**
 - A normal Action in combat is 6 seconds in length. 
-    - _This is good when automating the Enemy's turn, so the Player has time to see the Actions take place._ 
+    - _Enemy attacks are automated, meaning you don't press buttons. Ensure enough time exists for a player to see what the PLC is doing and how their attack played out._ 
 
 ## COMBAT LOGIC
 **How are you going to defeat the enemy?**
