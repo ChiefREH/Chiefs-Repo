@@ -131,7 +131,8 @@ Navigate the dungeon terrain using an interactive map:
 # 3. ENEMY STAT BLOCKS
 
 Randomly Generated Creature (1-6) for Combat:
-- Name/Type 
+- Name/Type
+- Armor Class (AC)
 - Hit Points (HP) 
 - Attack Damage (fixed value, no damage RNG) 
 
