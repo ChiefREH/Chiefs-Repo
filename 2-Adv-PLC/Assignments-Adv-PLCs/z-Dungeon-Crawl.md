@@ -52,7 +52,7 @@ Create an interface for Player Class selection based on the following three choi
 - :fire: Fireball spell (no bonus to attack, 2d6 dmg) 
 
 
-Use navigation and popup screens as needed
+>Use navigation and popup screens as needed
 
 
 
