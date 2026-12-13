@@ -89,7 +89,7 @@ Based on Player input, allocate the following data to each Class:
 6. Armor Class (AC)
 7. Hit Points (HP) 
 
->AC is the target number the Enemy is trying to meet or beat<br>
+>AC is the target number the **Enemy** is trying to meet or beat<br>
 >HP is how long you will last in combat!
 
 
