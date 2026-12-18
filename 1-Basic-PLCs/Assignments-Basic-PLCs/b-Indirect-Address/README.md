@@ -2,11 +2,11 @@
 
 - Substitute a hard-coded Array element (value) with a **CTU.ACC**
 - Hard-coded:
-    -STORAGE_ARRAY[3]
+    - My_Storage[3]
 - Soft-coded:
-    - STORAGE_ARRAY[Index_1.ACC] for a Dim 1 Array
-    - STORAGE_ARRAY[Index_1.ACC,Index_2.ACC] for a Dim 2 Array
-    - STORAGE_ARRAY[Index_1.ACC,Index_2.ACC,Index_3.ACC] for a Dim 3 Array
+    - Dim 1 Array: My_Storage[Index_1.ACC]
+    - Dim 2 Array: My_Storage[Index_1.ACC,Index_2.ACC]
+    - Dim 3 Array: My_Storage[Index_1.ACC,Index_2.ACC,Index_3.ACC]
 
 
 >Similar to using Registers **R[ ]** in Robotics
