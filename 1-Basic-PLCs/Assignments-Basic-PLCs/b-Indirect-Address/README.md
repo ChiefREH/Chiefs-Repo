@@ -1,11 +1,18 @@
 # INDIRECT ADDRESSING
 
 - Substitute a hard-coded Array element (value) with a **CTU.ACC**
-    - Hard-coded: STORAGE_ARRAY[3]
-    - Soft-coded: STORAGE_ARRAY[Index.ACC]
-        - _Similar to using Registers **R[ ]** in Robotics_
+- Hard-coded:
+    -STORAGE_ARRAY[3]
+- Soft-coded:
+    - STORAGE_ARRAY[Index_1.ACC] for a Dim 1 Array
+    - STORAGE_ARRAY[Index_1.ACC,Index_2.ACC] for a Dim 2 Array
+    - STORAGE_ARRAY[Index_1.ACC,Index_2.ACC,Index_3.ACC] for a Dim 3 Array
+
+
+>Similar to using Registers **R[ ]** in Robotics
+
 - There are dangers when writing to arrays that don't exist
-    - **Major Faults** will arise if you try to move data to an Array that does not exist!
+- **Major Faults** will arise if you try to move data to an Array that does not exist!
 
 
 ## DEMO: MANUAL PUSH
