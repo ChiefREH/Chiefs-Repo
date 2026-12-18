@@ -1,6 +1,6 @@
 # ARRAYS
 
-Arrays are a way to store data of the same type, in order to save crucial memory space
+Arrays are a way to store **data of the same type**, in order to **save crucial memory space**
 
 >Think of data as old fashion snail mail
 
