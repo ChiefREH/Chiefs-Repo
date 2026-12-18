@@ -12,7 +12,7 @@
 >Similar to using Registers **R[ ]** in Robotics
 
 - There are dangers when writing to arrays that don't exist
-- **Major Faults** will arise if you try to move data to an Array that does not exist!
+- **Major Faults** will arise if you try to move data to an **Array that does not exist!**
 
 
 ## DEMO: MANUAL PUSH
