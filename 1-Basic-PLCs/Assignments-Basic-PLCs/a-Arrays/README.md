@@ -11,3 +11,5 @@ We need to know where to send (store) this mail:
 - The first dimension (Dim 1) tells us which hotel on that street
 - The second dimension (Dim 2) tells us which floor in that hotel
 - The third dimension (Dim 3) tells us which door on that floor in that hotel
+
+>I know that's not a perfect analogy, but you get the idea.
