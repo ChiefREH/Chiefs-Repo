@@ -8,4 +8,4 @@ Having a strong password is essential for network security!
 
 
 
->Listed sites does not imply endorsement.
+>Listing a site does not imply endorsement.
