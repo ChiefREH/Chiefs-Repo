@@ -13,7 +13,6 @@
     - nodes for RaspberryPi GPIO
     - node-ui-table (for data collection, sorting,SCADA)
     - node-crypto-js (for AES encryption)
-    - node-red-contrib-counter (for simple loop counting)
 
 ## Color theme
 - I prefer dark mode (monokai theme)
