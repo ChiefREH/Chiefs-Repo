@@ -11,7 +11,7 @@
     -ui-led (for Dashboards) 
     - dashboard (for Dashboard UI) deprecated, use anyway!
     - nodes for RaspberryPi GPIO
-    - node-ui-table (for SCADA)
+    - node-ui-table (for data collection, sorting,SCADA)
     - node-crypto-js (for AES encryption)
     - node-red-contrib-counter (for simple loop counting)
 
