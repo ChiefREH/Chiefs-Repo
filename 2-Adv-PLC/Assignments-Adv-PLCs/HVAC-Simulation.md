@@ -48,7 +48,7 @@ Replicate this sequence using a PLC/HMI and Signal Generator:
 - Wait 5 seconds
 - Gas valve **opens**
 - Wait 5 seconds
-- Fire is **ignited** in the heat exchanger (fire!)
+- Fire is **ignited** in the heat exchanger (kaboom!)
 - Wait 5 seconds
 - Ignition device turns **OFF**
 - Wait 10 seconds
@@ -64,7 +64,7 @@ Replicate this sequence using a PLC/HMI and Signal Generator:
 - Wait 10 Seconds
 - Main Blower motor turns **OFF**
 - Wait 5 seconds
-- Thermostat **monitors** for temperature changes from the Signal Generator
+- Thermostat continues to **monitors** for temperature changes from the Signal Generator
 - Repeat from the top!
 
 ### NOTES 
