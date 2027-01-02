@@ -67,9 +67,13 @@ Replicate this sequence using a PLC/HMI and Signal Generator:
 - Thermostat **monitors** for temperature changes from the Signal Generator
 - Repeat from the top!
 
- 
-**Note:** The timing I use is arbitrary and may not reflect real-world settings.
+### NOTES 
 
+The timing I use is arbitrary and may not reflect real-world settings.
+
+Visual feedback such as lights, indicators, flames, glowing device, spinning motors/fans, energized wiring and other special effects **are required** for this exercise.
+
+>Remember, you are building the interface for an important (paying) customer, so make it look spectacular!
 
 
 ## MEME
