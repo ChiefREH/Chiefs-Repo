@@ -66,10 +66,11 @@ Main Blower motor turns **OFF**
 Wait 5 seconds
 Thermostat **monitors** for temperature changes from the Signal Generator
 
-REPEAT
+JMP to Step 1
 
  
 **Note:** The timing I use is arbitrary and may not reflect real-world settings.
+
 
 
 ## MEME
