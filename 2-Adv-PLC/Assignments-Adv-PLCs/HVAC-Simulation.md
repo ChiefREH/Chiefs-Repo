@@ -22,12 +22,14 @@ A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that
 ## SEQUENCE
 
 1. Thermostat sends a signal based on a temperature setpoint
-2. Inducer motor
-3. Pressure Switches
-4. Ignition device
-5. Gas valve
-6. Blower motor
-7. 
+2. Inducer motor kicks on for 20 seconds
+3. Pressure Switches (x2) activate (one at 5 sec, the other at 10 sec)
+4. Ignition device heats up (glows)
+5. Gas valve opens
+6. Fire is ignited in the heat exchanger
+7. Wait 15 seconds
+8. Blower motor kicks on to heat the house
+ 
 
 
 ## MEME
