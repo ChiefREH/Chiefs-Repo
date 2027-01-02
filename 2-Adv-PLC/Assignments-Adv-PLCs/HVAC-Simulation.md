@@ -35,38 +35,36 @@ Thermostat **setpoint** will be within that temperature range.
 
 Replicate this sequence using a PLC/HMI and Signal Generator:
 
-Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
-Thermostat sends an **ON** signal based on a temperature setpoint
-Inducer motor kicks **ON**
-Wait 10 seconds
-Pressure Switch **1** activates
-Wait 5 seconds
-Pressure Switch **2** activates
-Wait 5 seconds
-Ignition device turns **ON** (glows)
-Wait 5 seconds
-Gas valve **opens**
-Wait 5 seconds
-Fire is ignited in the heat exchanger
-Wait 5 seconds
-Ignition device goers **OFF**
-Wait 10 seconds
-Main Blower motor kicks **ON** to heat the house
-We are now heating the house!
-Dial **up** the Signal Generator to replicate a **warm** temperature condition in the house
-Thermostat sends an **OFF** signal based on a temperature setpoint
-Wait 5 seconds
-Gas Valve **closes**
-Wait 5 seconds
-Fire in the heat exchanger goes **out**
-Wait 5 seconds
-Inducer motor turns **OFF**
-Wait 10 Seconds
-Main Blower motor turns **OFF**
-Wait 5 seconds
-Thermostat **monitors** for temperature changes from the Signal Generator
-
-JMP to Step 1
+- Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
+- Thermostat sends an **ON** signal based on a temperature setpoint that we entered on the HMI
+- Inducer motor kicks **ON**
+- Wait 10 seconds
+- Pressure Switch **1** activates
+- Wait 5 seconds
+- Pressure Switch **2** activates
+- Wait 5 seconds
+- Ignition device turns **ON** (glows)
+- Wait 5 seconds
+- Gas valve **opens**
+- Wait 5 seconds
+- Fire is ignited in the heat exchanger
+- Wait 5 seconds
+- Ignition device turns **OFF**
+- Wait 10 seconds
+- Main Blower motor kicks **ON** to heat the house
+- Dial **up** the Signal Generator to replicate a **warm** temperature condition in the house
+- Thermostat sends an **OFF** signal based on a temperature setpoint that we entered on the HMI
+- Wait 5 seconds
+- Gas Valve **closes**
+- Wait 5 seconds
+- Fire in the heat exchanger goes **out**
+- Wait 5 seconds
+- Inducer motor turns **OFF**
+- Wait 10 Seconds
+- Main Blower motor turns **OFF**
+- Wait 5 seconds
+- Thermostat **monitors** for temperature changes from the Signal Generator
+- Repeat from the top!
 
  
 **Note:** The timing I use is arbitrary and may not reflect real-world settings.
