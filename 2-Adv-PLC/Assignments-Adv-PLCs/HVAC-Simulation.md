@@ -12,8 +12,15 @@ Simulate these components:
 - Ignition device
 - Gas valve
 - Blower motor
+- All wiring and ducting
+
+A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that the Thermostat will respond to.
 
 ![HVAC System](Assignments-Adv-PLC-Images/Carrier-HVAC.png)
+
+
+## SEQUENCE
+
 
 
 ## MEME
