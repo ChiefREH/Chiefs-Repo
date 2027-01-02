@@ -35,19 +35,30 @@ Thermostat **setpoint** will be within that temperature range.
 
 Replicate this sequence using a PLC/HMI and Signal Generator:
 
-1. Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
-2. Thermostat sends an **ON** signal based on a temperature setpoint
-3. Inducer motor kicks on for 20 seconds
-4. Pressure Switches (x2) activate (one at 8 sec, the other at 14 sec)
-5. Ignition device heats up (glows) for 6 seconds
-6. Gas valve opens
-7. Wait 3 seconds
-8. Fire is ignited in the heat exchanger
-9. Wait 15 seconds
-10. Blower motor kicks on to heat the house
-11. Dial **up** the Signal Generator to replicate a **warm** temperature condition in the house
-12. Thermostat sends an **OFF** signal based on a temperature setpoint
-13. 
+Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
+Thermostat sends an **ON** signal based on a temperature setpoint
+Inducer motor kicks ON
+Wait 20 seconds
+Pressure Switch 1 actives
+Wait 6 seconds
+Pressure Switch 2 activate
+Wait 6 seconds
+Ignition device heats up (glows)
+Wait 6 seconds
+Gas valve opens
+Wait 3 seconds
+Fire is ignited in the heat exchanger
+Wait 15 seconds
+Blower motor kicks on to heat the house
+Dial **up** the Signal Generator to replicate a **warm** temperature condition in the house
+Thermostat sends an **OFF** signal based on a temperature setpoint
+Wait 3 seconds
+Gas Valve closes and the fire goes out
+Wait 3 seconds
+Ignition device goes OFF
+Wait 3 seconds
+
+
  
 **Note:** The timing I use is arbitrary and may not reflect real-world settings.
 
