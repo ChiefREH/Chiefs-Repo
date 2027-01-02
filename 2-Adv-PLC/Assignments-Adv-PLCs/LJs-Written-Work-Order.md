@@ -14,7 +14,7 @@ There are 2 lights (**“Green_Light”** and **“Yellow_light”**). The green
 
 Use a counter to count the times that push start has been pressed. When the counter reaches 10, turn on a bit called **“SERVICE”**. Use a push button input called **“RESET”** to reset the count and turn off the **“SERVICE”** bit.
 
-## EXAMPLE
+### EXAMPLE
 
 ```text
 +----------------------------------------------------------------------------------------+
