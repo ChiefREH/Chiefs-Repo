@@ -4,6 +4,15 @@ Create a PLC/HMI simulation of a simplified HVAC **Gas Heat Control System**.
 
 ## PARAMETERS
 
+Simulate these components:
+
+- Thermostat
+- Inducer motor
+- Pressure Switches
+- Ignition device
+- Gas valve
+- Blower motor
+
 
 
 ## MEME
@@ -21,3 +30,7 @@ Use the following memetic as a guide:
 - I: **I**gniter hot surface glows
 - G: **G**as valve opens
 - B: **B**lower motor kicks on
+
+## REFERENCE
+
+[Carrier HVAC Parts](https://www.carrier.com/residential/en/ca/products/furnaces/furnace-parts/)
