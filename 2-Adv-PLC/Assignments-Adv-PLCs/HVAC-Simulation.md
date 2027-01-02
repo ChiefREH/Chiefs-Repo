@@ -21,6 +21,13 @@ A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that
 
 ## SEQUENCE
 
+1. Thermostat sends a signal based on a temperature setpoint
+2. Inducer motor
+3. Pressure Switches
+4. Ignition device
+5. Gas valve
+6. Blower motor
+7. 
 
 
 ## MEME
