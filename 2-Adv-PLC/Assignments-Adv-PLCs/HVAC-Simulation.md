@@ -48,7 +48,7 @@ Replicate this sequence using a PLC/HMI and Signal Generator:
 - Wait 5 seconds
 - Gas valve **opens**
 - Wait 5 seconds
-- Fire is ignited in the heat exchanger
+- Fire is **ignited** in the heat exchanger (fire!)
 - Wait 5 seconds
 - Ignition device turns **OFF**
 - Wait 10 seconds
