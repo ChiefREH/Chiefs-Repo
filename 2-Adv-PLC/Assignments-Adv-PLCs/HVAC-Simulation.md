@@ -21,6 +21,8 @@ A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that
 
 ## SEQUENCE
 
+
+
 1. Dial down the Signal Generator to replicate a cold temperature condition in the house
 2. Thermostat sends a signal based on a temperature setpoint
 3. Inducer motor kicks on for 20 seconds
@@ -32,6 +34,7 @@ A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that
 9. Wait 15 seconds
 10. Blower motor kicks on to heat the house
  
+**Note:** The timing I use is arbitrary and may not reflect real-world settings.
 
 
 ## MEME
