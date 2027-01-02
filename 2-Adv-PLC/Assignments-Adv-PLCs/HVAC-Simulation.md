@@ -73,7 +73,7 @@ The timing I use is arbitrary and may not reflect real-world settings.
 
 Visual feedback such as lights, indicators, flames, glowing device, spinning motors/fans, energized wiring and other special effects **are required** for this exercise.
 
->Remember, you are building the interface for an important (paying) customer, so make it look spectacular!
+>Remember, you are building this interface for a very important (paying) client, so make it look spectacular!
 
 
 ## MEME
