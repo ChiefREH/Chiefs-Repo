@@ -37,6 +37,7 @@ Replicate this sequence using a PLC/HMI and Signal Generator:
 
 - Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
 - Thermostat sends an **ON** signal based on a temperature setpoint that we entered on the HMI
+- Wait 5 seconds
 - Inducer motor kicks **ON**
 - Wait 10 seconds
 - Pressure Switch **1** activates
