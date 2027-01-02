@@ -13,6 +13,7 @@ Simulate these components:
 - Gas valve
 - Blower motor
 
+![HVAC System](Assignments-Adv-PLC-Images/Carrier-HVAC.png)
 
 
 ## MEME
