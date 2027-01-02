@@ -14,7 +14,7 @@ Simulate these components:
 - Blower motor
 - All wiring and ducting
 
-A variable setpoint input will be required on the HMI.
+A **variable setpoint input** will be required on the HMI.
 
 A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that the Thermostat will detect.
 
@@ -23,6 +23,9 @@ An **ANALOG INPUT MODULE** will be required for the **SIGNAL GENERATOR** Input.
 **SIGNAL GENERATOR/ANALOG INPUT** signals can be either **Voltage** or **Current** based.
 
 **Signals** will be mapped to a temperature range of **65 degrees to 85 degrees.**
+
+Thermostat **setpoint** will be within that temperature range.
+
 
 
 ![HVAC System](Assignments-Adv-PLC-Images/Carrier-HVAC.png)
