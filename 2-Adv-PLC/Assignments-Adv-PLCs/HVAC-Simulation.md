@@ -14,14 +14,18 @@ Simulate these components:
 - Blower motor
 - All wiring and ducting
 
-A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that the Thermostat will respond to.
+
+A **SIGNAL GENERATOR** will be used to simulate changes in room temperature that the Thermostat will detect.
+
+An **ANALOG INPUT MODULE** will be required for the **SIGNAL GENERATOR** Input
+
 
 ![HVAC System](Assignments-Adv-PLC-Images/Carrier-HVAC.png)
 
 
 ## SEQUENCE
 
-Replicate this sequence using teh PLC and HMI:
+Replicate this sequence using a PLC/HMI and Signal Generator:
 
 1. Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
 2. Thermostat sends an **ON** signal based on a temperature setpoint
@@ -35,7 +39,7 @@ Replicate this sequence using teh PLC and HMI:
 10. Blower motor kicks on to heat the house
 11. Dial **up** the Signal Generator to replicate a **warm** temperature condition in the house
 12. Thermostat sends an **OFF** signal based on a temperature setpoint
-
+13. 
  
 **Note:** The timing I use is arbitrary and may not reflect real-world settings.
 
