@@ -37,28 +37,36 @@ Replicate this sequence using a PLC/HMI and Signal Generator:
 
 Dial **down** the Signal Generator to replicate a **cold** temperature condition in the house
 Thermostat sends an **ON** signal based on a temperature setpoint
-Inducer motor kicks ON
+Inducer motor kicks **ON**
 Wait 10 seconds
-Pressure Switch 1 activates
+Pressure Switch **1** activates
 Wait 5 seconds
-Pressure Switch 2 activates
+Pressure Switch **2** activates
 Wait 5 seconds
-Ignition device heats up (glows)
+Ignition device turns **ON** (glows)
 Wait 5 seconds
-Gas valve opens
+Gas valve **opens**
 Wait 5 seconds
 Fire is ignited in the heat exchanger
+Wait 5 seconds
+Ignition device goers **OFF**
 Wait 10 seconds
-Blower motor kicks on to heat the house
-We are now heating the house
+Main Blower motor kicks **ON** to heat the house
+We are now heating the house!
 Dial **up** the Signal Generator to replicate a **warm** temperature condition in the house
 Thermostat sends an **OFF** signal based on a temperature setpoint
-Wait 3 seconds
-Gas Valve closes and the fire goes out
-Wait 3 seconds
-Ignition device goes OFF
-Wait 3 seconds
+Wait 5 seconds
+Gas Valve **closes**
+Wait 5 seconds
+Fire in the heat exchanger goes **out**
+Wait 5 seconds
+Inducer motor turns **OFF**
+Wait 10 Seconds
+Main Blower motor turns **OFF**
+Wait 5 seconds
+Thermostat **monitors** for temperature changes from the Signal Generator
 
+REPEAT
 
  
 **Note:** The timing I use is arbitrary and may not reflect real-world settings.
