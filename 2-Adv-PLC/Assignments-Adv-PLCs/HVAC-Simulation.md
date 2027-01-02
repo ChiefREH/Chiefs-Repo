@@ -4,11 +4,14 @@ Create a PLC/HMI simulation of a simplified HVAC **Gas Heat Control System**.
 
 ## PARAMETERS
 
+
+
+## MEME
+
 Use the following memetic as a guide:
 
 - "**T**ake **I**t **S**low, **I**t's **G**onna **B**low!"
 
-## MEME
 
 **T-I-S-I-G-B**
 
